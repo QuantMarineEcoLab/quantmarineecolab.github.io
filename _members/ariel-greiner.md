@@ -2,7 +2,7 @@
 name: Ariel Greiner
 image: images/headshots/ariel-greiner.png
 role: postdoc
-group: current
+group: alumni
 description: Postdoctoral Scholar
 aliases:
   - A. Greiner
